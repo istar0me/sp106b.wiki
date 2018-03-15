@@ -7,7 +7,7 @@
     * 若改成星號(*)代表重複 0 次以上；加號(+)代表重複 1 次以上
 * [專為中學生寫的 C 語言程式書 >> 前言](https://mdbookspace.com/view/c/)
 * 開發程式最好不要依賴 IDE，最好熟悉 GCC 的指令
-* 現在也可考慮 LLVM，蘋果主導的 C 語言編譯
+* 現在也可考慮 LLVM，蘋果主導的 C 語言編譯器
 * C99 後的能在 for 迴圈的第一個 argument 中定義
 ```C
 #include <stdio.h>
